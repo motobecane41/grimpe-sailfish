@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Grimpe
+Comment=Jeu de tour a deux boutons, dans l'esprit de Nebulus
+Icon=grimpe
+Exec=/usr/bin/grimpe
+
+[X-Sailjail]
+Sandboxing=Disabled
